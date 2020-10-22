@@ -13,6 +13,8 @@ paper](https://pdfs.semanticscholar.org/be47/da0d4a057f5e2f9324a476c1417a3fa9ad8
 by Mauno Vähä that explores microservices design as it applies to multiplayer
 online RPGs. We will use it as a reference for this project.
 
+[Design Document](https://docs.google.com/document/d/1UFdZLXFNJEXsKti0vM-CDGuFxrR4l7G_yddqmNFJjb8)
+
 ## Thoughts / Notes (2020-09-09)
 * RTS potentially 
 * precalculate graphical/physics in cloud and send to client
