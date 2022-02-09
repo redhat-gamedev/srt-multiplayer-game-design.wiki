@@ -54,6 +54,10 @@ online RPGs. We will use it as a reference for this project.
 * gravitational trope to determine where players can spawn
 
 ## Architectural Design
+2022 update - based on team conversation here is the updated draft components architecture:
+![](https://github.com/redhat-gamedev/srt-multiplayer-game-design/blob/master/srt-arch-draft2022-02-08.png)
+
+Original design components list is below:
 * account service
 * * ties an "identity" to a player (game stuff)
 * website
